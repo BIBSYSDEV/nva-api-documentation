@@ -1,5 +1,5 @@
 # Authenticating
-Contact [kontakt@sikt.no](mailto:kontakt@sikt.no?subject=Tilgang%20til%20NVA%20API) to request
+Contact Sikt to request
 access the NVA API on behalf of your institution. When this is established, you should get a
 `clientId` and `clientSecret` in return. This will be used to obtain an access token that is used
 when accessing the API.
