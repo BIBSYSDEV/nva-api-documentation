@@ -48,15 +48,15 @@ Employments are tied to the person identifier. There are several ways to find it
 
 ### By keeping your own mapping
 
-In the long run, it is probably best to keep your own mapping between your persons and their
+In the long run, it is probably best to keep your own mapping between your employees and their
 person identifiers. Once you have found a person's identifier, for example with one of the ways
-above, store it in your own system. Then you can go straight to the employment endpoints next time,
+below, store it in your own system. Then you can go straight to the employment endpoints next time,
 without looking the person up again.
 
-It may also be a good idea to make the person identifier part of your routine when onboarding new
-employees, so that it is added to your records from the start.
-
 ### By national identity number
+
+> [!NOTE]
+> This endpoint is a temporary solution during a transition period.
 
 Looking up a person by national identity number requires its own access token. If you have a valid
 reason to use this lookup, you can request such a token as described in
