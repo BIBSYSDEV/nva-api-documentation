@@ -27,6 +27,7 @@ We have a few principles when it comes to versioning that all users of the API n
 * [Authentication](scenarios/authenticating/index.md)
 * [Organization search](scenarios/organization.md)
 * [Person search](scenarios/person.md)
+* [Employments](scenarios/employment.md)
 * [NVA Search Service](https://github.com/BIBSYSDEV/nva-search-api/blob/main/README.md)
    * [Resources (Publication)](https://github.com/BIBSYSDEV/nva-search-api/blob/main/search-commons/src/main/java/no/unit/nva/search/resource/README.md)
    * [Tickets](https://github.com/BIBSYSDEV/nva-search-api/blob/main/search-commons/src/main/java/no/unit/nva/search/ticket/README.md)
